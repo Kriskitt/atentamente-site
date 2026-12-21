@@ -68,7 +68,17 @@
         if (meta) meta.content = document.title;
       }
       const summary = document.querySelector(".project-header__summary");
-      if (summary) summary.textContent = project.description[lang];
+      if (summary) {
+        summary.textContent = project.description[lang];
+        if (project.link) {
+          const link = document.createElement("a");
+          link.textContent = project.link.label[lang];
+          link.href = project.link.href;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          summary.append(document.createElement("br"), link);
+        }
+      }
       if (summary) gallery.style.setProperty("--mobile-gallery-top", `${Math.max(70, Math.ceil(summary.getBoundingClientRect().bottom + 20))}px`);
       if (summary) gallery.style.setProperty("--gallery-top", `${Math.max(innerWidth <= 1032 ? 40 : 98, Math.ceil(summary.getBoundingClientRect().bottom + 12))}px`);
       gallery.setAttribute("aria-label", `${project.title[lang]} gallery`);

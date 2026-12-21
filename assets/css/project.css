@@ -29,6 +29,9 @@
   white-space:pre-line;
   transform:translateX(-50%)
 }
+.site-header .project-header__summary a {
+  text-decoration:underline
+}
 @media(min-width:1033px) {
   .project-header {
     align-items:flex-start
