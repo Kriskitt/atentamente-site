@@ -37,7 +37,8 @@
     align-items:flex-start
   }
   .project-header__back {
-    margin-right:0
+    margin-right:0;
+    margin-top:-3px
   }
   .project-header__summary {
     position:static;
@@ -148,7 +149,8 @@
     align-items:flex-start
   }
   .project-header__back {
-    margin-right:0
+    margin-right:0;
+    margin-top:-3px
   }
   .project-page {
     overflow-x:hidden;
